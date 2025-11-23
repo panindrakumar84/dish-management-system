@@ -1,0 +1,18 @@
+### Variables
+@baseUrl = http://localhost:5000
+@apiUrl = {{baseUrl}}/api
+
+### health check
+GET {{baseUrl}}/health
+
+### Get All Dishes
+GET {{apiUrl}}/dishes
+
+### Update Dish - Toggle Publish Status
+PATCH {{apiUrl}}/dishes/1
+
+### Test Invalid Dish ID
+PATCH {{apiUrl}}/dishes/999
+
+### Test Invalid Dish ID Format
+PATCH {{apiUrl}}/dishes/abc
